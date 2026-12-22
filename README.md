@@ -4,7 +4,7 @@ Reads a supplier invoice (PDF or photo), checks it, asks a person to approve it,
 
 ## Demo video (2:08)
 
-[Watch the demo video](docs/demo.mp4)
+https://github.com/user-attachments/assets/3e8e2d89-cf05-42d9-9f08-a738cac2b083
 
 Upload an invoice: Claude reads it, code checks it,
 a person approves it, and the bill appears in Xero.
