@@ -1,0 +1,194 @@
+{
+  "01_correct": {
+    "supplier": "ABC Furniture",
+    "invoice_no": "AF-20418",
+    "invoice_date": "2026-12-14",
+    "due_date": "2027-01-13",
+    "currency": "USD",
+    "lines": [
+      {
+        "description": "Steel shelving unit, 5 shelves",
+        "qty": 4,
+        "unit_price": 89.5,
+        "amount": 358.0
+      },
+      {
+        "description": "Packing tape, box of 36",
+        "qty": 3,
+        "unit_price": 42.0,
+        "amount": 126.0
+      },
+      {
+        "description": "Safety gloves, pair",
+        "qty": 25,
+        "unit_price": 6.4,
+        "amount": 160.0
+      }
+    ],
+    "subtotal": 644.0,
+    "tax": 51.52,
+    "total": 695.52
+  },
+  "02_duplicate": {
+    "supplier": "ABC Furniture",
+    "invoice_no": "AF-20418",
+    "invoice_date": "2026-12-14",
+    "due_date": "2027-01-13",
+    "currency": "USD",
+    "lines": [
+      {
+        "description": "Steel shelving unit, 5 shelves",
+        "qty": 4,
+        "unit_price": 89.5,
+        "amount": 358.0
+      },
+      {
+        "description": "Packing tape, box of 36",
+        "qty": 3,
+        "unit_price": 42.0,
+        "amount": 126.0
+      },
+      {
+        "description": "Safety gloves, pair",
+        "qty": 25,
+        "unit_price": 6.4,
+        "amount": 160.0
+      }
+    ],
+    "subtotal": 644.0,
+    "tax": 51.52,
+    "total": 695.52
+  },
+  "03_wrong_total": {
+    "supplier": "ABC Furniture",
+    "invoice_no": "AF-20431",
+    "invoice_date": "2026-12-14",
+    "due_date": "2027-01-13",
+    "currency": "USD",
+    "lines": [
+      {
+        "description": "Steel shelving unit, 5 shelves",
+        "qty": 4,
+        "unit_price": 89.5,
+        "amount": 358.0
+      },
+      {
+        "description": "Packing tape, box of 36",
+        "qty": 3,
+        "unit_price": 42.0,
+        "amount": 126.0
+      },
+      {
+        "description": "Safety gloves, pair",
+        "qty": 25,
+        "unit_price": 6.4,
+        "amount": 160.0
+      }
+    ],
+    "subtotal": 644.0,
+    "tax": 51.52,
+    "total": 965.52
+  },
+  "04_missing_number": {
+    "supplier": "ABC Furniture",
+    "invoice_no": null,
+    "invoice_date": "2026-12-14",
+    "due_date": "2027-01-13",
+    "currency": "USD",
+    "lines": [
+      {
+        "description": "Steel shelving unit, 5 shelves",
+        "qty": 4,
+        "unit_price": 89.5,
+        "amount": 358.0
+      },
+      {
+        "description": "Packing tape, box of 36",
+        "qty": 3,
+        "unit_price": 42.0,
+        "amount": 126.0
+      },
+      {
+        "description": "Safety gloves, pair",
+        "qty": 25,
+        "unit_price": 6.4,
+        "amount": 160.0
+      }
+    ],
+    "subtotal": 644.0,
+    "tax": 51.52,
+    "total": 695.52
+  },
+  "05_unknown_supplier": {
+    "supplier": "Blue Heron Office Supply",
+    "invoice_no": "BH-7702",
+    "invoice_date": "2026-12-14",
+    "due_date": "2027-01-13",
+    "currency": "USD",
+    "lines": [
+      {
+        "description": "Steel shelving unit, 5 shelves",
+        "qty": 4,
+        "unit_price": 89.5,
+        "amount": 358.0
+      },
+      {
+        "description": "Packing tape, box of 36",
+        "qty": 3,
+        "unit_price": 42.0,
+        "amount": 126.0
+      },
+      {
+        "description": "Safety gloves, pair",
+        "qty": 25,
+        "unit_price": 6.4,
+        "amount": 160.0
+      }
+    ],
+    "subtotal": 644.0,
+    "tax": 51.52,
+    "total": 695.52
+  },
+  "06_photo": {
+    "supplier": "Bayside Wholesale",
+    "invoice_no": "BW-3389",
+    "invoice_date": "2026-12-16",
+    "due_date": "2027-01-15",
+    "currency": "USD",
+    "lines": [
+      {
+        "description": "Pine board 2x4, 8 ft",
+        "qty": 60,
+        "unit_price": 5.25,
+        "amount": 315.0
+      },
+      {
+        "description": "Plywood sheet 4x8, 1/2 in",
+        "qty": 12,
+        "unit_price": 38.75,
+        "amount": 465.0
+      }
+    ],
+    "subtotal": 780.0,
+    "tax": 62.4,
+    "total": 842.4
+  },
+  "07_rejected": {
+    "supplier": "ABC Furniture",
+    "invoice_no": "AF-20455",
+    "invoice_date": "2026-12-18",
+    "due_date": "2027-01-17",
+    "currency": "USD",
+    "lines": [
+      {
+        "description": "Cordless drill kit",
+        "qty": 2,
+        "unit_price": 149.0,
+        "amount": 298.0
+      }
+    ],
+    "subtotal": 298.0,
+    "tax": 23.84,
+    "total": 321.84
+  }
+}
